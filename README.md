@@ -42,11 +42,13 @@ Your Markdown content here.
 
 ## Important config step
 
-Update `_config.yml` with your real values:
+`_config.yml` is prefilled for:
 
-- `url: "https://<your-username>.github.io"`
-- `baseurl: "/<repo-name>"`
+- `url: "https://moona00n.github.io"`
+- `baseurl: "/minimal-tech-blog"`
 
-If the repo is your user site (like `<your-username>.github.io`), set:
+If your repository name is different, update only `baseurl`.
+
+If the repo is your user site (`moona00n.github.io`), set:
 
 - `baseurl: ""`
