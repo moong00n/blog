@@ -1,0 +1,6 @@
+title: Coding Moon
+description: Minimal writing about code, systems, and ideas.
+url: "https://<your-username>.github.io"
+baseurl: "/<repo-name>"
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
