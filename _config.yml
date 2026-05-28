@@ -1,6 +1,6 @@
 title: Coding Moon
 description: Minimal writing about code, systems, and ideas.
-url: "https://moona00n.github.io"
-baseurl: "/minimal-tech-blog"
+url: "https://moong00n.github.io"
+baseurl: "/blog"
 markdown: kramdown
 permalink: /:year/:month/:day/:title/
